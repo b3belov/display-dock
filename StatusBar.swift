@@ -76,23 +76,23 @@ final class StatusBar: NSObject, NSApplicationDelegate {
         let label = automation.switching ? "Switching…" : enabled ? "On" : "Off"
         item.button?.toolTip = "DisplayDock · " + label
         item.button?.setAccessibilityValue(label)
-        let image = NSImage(size: NSSize(width: 22, height: 18), flipped: false) { _ in
+        let image = NSImage(size: NSSize(width: 18, height: 16), flipped: false) { _ in
             NSColor.black.set()
-            let frame = NSBezierPath(roundedRect: NSRect(x: 1.75, y: 4.75, width: 18.5, height: 12),
-                                    xRadius: 2.25, yRadius: 2.25)
-            frame.lineWidth = 1.5
+            let frame = NSBezierPath(roundedRect: NSRect(x: 1.5, y: 4.5, width: 15, height: 9.5),
+                                    xRadius: 1.85, yRadius: 1.85)
+            frame.lineWidth = 1.4
             frame.stroke()
             func bar(_ x: CGFloat, _ y: CGFloat, _ w: CGFloat, _ h: CGFloat) {
                 NSBezierPath(roundedRect: NSRect(x: x, y: y, width: w, height: h),
-                             xRadius: 0.8, yRadius: 0.8).fill()
+                             xRadius: 0.65, yRadius: 0.65).fill()
             }
-            bar(10, 1.75, 2, 3)
-            bar(6.5, 0.75, 9, 1.5)
+            bar(8.2, 2, 1.6, 2.5)
+            bar(5.3, 1.2, 7.4, 1.25)
             if enabled {
-                bar(4.5, 7, 2, 7.5)
+                bar(3.8, 6.35, 1.6, 5.8)
             } else {
-                bar(8, 7.5, 2, 6.5)
-                bar(12, 7.5, 2, 6.5)
+                bar(6.6, 6.75, 1.6, 5)
+                bar(9.8, 6.75, 1.6, 5)
             }
             return true
         }

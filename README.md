@@ -37,7 +37,7 @@ DisplayDock requires an Apple silicon MacBook with macOS 14 or later. Base M3 mo
 
 The downloadable build is ad-hoc signed and has no Apple notarization. macOS may block its first launch. Review [Apple’s guidance on opening downloaded apps](https://support.apple.com/en-us/102445) or build from source below.
 
-To verify a download, save its matching `.sha256` file beside the ZIP. For version 1.1.0, run `shasum -a 256 -c DisplayDock-1.1.0-macos-arm64.zip.sha256` in that directory.
+To verify a download, save its matching `.sha256` file beside the ZIP. For version 1.1.1, run `shasum -a 256 -c DisplayDock-1.1.1-macos-arm64.zip.sha256` in that directory.
 
 ## How it works
 
